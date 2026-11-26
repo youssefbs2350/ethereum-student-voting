@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# Hardhat
+cache/
+artifacts/
+
+# Frontend build
+frontend/dist/
+frontend/node_modules/
+
+# Env files
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

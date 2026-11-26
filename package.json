@@ -1,0 +1,37 @@
+{
+  "name": "ethereum-student-voting",
+  "version": "1.0.0",
+  "description": "Plateforme décentralisée de vote étudiant basée sur Ethereum, Smart Contracts Solidity, Multi-Entités et MetaMask",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "chain": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  },
+  "keywords": [
+    "ethereum",
+    "solidity",
+    "smart-contracts",
+    "voting",
+    "student-voting",
+    "metamask",
+    "hardhat",
+    "react",
+    "multi-entities",
+    "audit"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "chai": "^4.3.7",
+    "ethers": "^6.11.1",
+    "hardhat": "^2.22.18"
+  }
+}
